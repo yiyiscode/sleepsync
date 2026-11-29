@@ -19,6 +19,7 @@
 1. All four PRs are CI green (2026-11-27). The user reviews and merges #22 → #24 → #26 → #25.
 2. While merging (Claude): resolve conflicts; `UpToDate` must refresh `lastSyncAt`; `SyncResult.message()` must cover every result; map the Health Connect rate-limit error to a friendly result.
 3. Done 2026-11-27: dedup + paging fix verified on the phone (branch `test/phone-dedup`, now installed; delete after merge). Drive November file is clean: 15 rows. After merging, re-check on the phone with #16/#18 included.
+   - 2026-11-30: 11/28-11/29 were missing because the #27 spike build (version code 6, Sync only checked permissions) was left on the phone. Reinstalled `test/phone-dedup` as version code 7 and synced: 18 rows. Rule: never leave a spike build on the phone; reinstall a syncing build right after a spike.
 4. Done: #13 acceptance comment posted.
 5. Clean up: branch `exp/hc-alpha11`, worktree `D:\Learning\sleepsync-exp`, agent worktrees under `.claude/worktrees/`.
 6. Remaining tickets: #15 (backfill), then #17.
